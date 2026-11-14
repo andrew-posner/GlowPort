@@ -67,3 +67,11 @@ I made a number of changes to the case:
 <img width="1470" height="956" alt="Screenshot 2026-11-12 at 1 50 17 PM" src="https://github.com/user-attachments/assets/5d0fedcc-6eff-4317-bc03-f2d2ac8692ca" />
 
 **Total time spent: 3h 5m**
+
+## Fixed JST Connectors and rearranged parts
+
+I realized I made a bunch of mistakes when making the pcb. I placed a lot of components in positions that weren't balanced with the other side, and I accidentally used the wrong JST connector. I made everything equally distanced apart pretty easily, but the hard part was the JST connector. There are no SMD versions of the JST connector that is used on LEDs (SMR-03V-B). I spent a good 20 minutes trying to find a 3d model, and eventually ended up modeling it myself, which took another 30 minutes. After that, I realized that since it isn't SMD, I would have to mechanically mount it to the PCB. I spent 40 minutes playing around with the model until I ended up with a 3D printable mechanical mount, and then I spent another 30 minutes putting it onto the PCB and adding screws and nuts. It does look like it will work, and I'm pretty satisfyed with how it looks, it just took forever to make.
+
+**Total time spent: 2h 5m**
+
+
