@@ -1,6 +1,6 @@
 # GlowPort
 
-<img width="2940" height="1612" alt="LED_Controller_Case_Render" src="https://github.com/user-attachments/assets/98f9d4ce-2180-471e-b344-2def5ec8a689" />
+<img width="2940" height="1272" alt="Front View" src="https://github.com/user-attachments/assets/88e68534-9ace-4f47-b10e-c8b7b56630d5" />
 
 Web Project Link - [https://a360.co/3UtJbmz](https://a360.co/4tyC4Gl)
 
