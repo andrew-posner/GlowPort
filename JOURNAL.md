@@ -74,6 +74,13 @@ I realized I made a bunch of mistakes when making the pcb. I placed a lot of com
 
 <img width="1019" height="527" alt="Screenshot 2026-11-14 at 3 34 33 PM" src="https://github.com/user-attachments/assets/f362fe54-d44d-4b43-9f6a-1d51f7ec6ca1" />
 
-**Total time spent: 2h 5m**
+## Finished Cadding
+
+I added two keyboard buttons under the rotary encoders, updated the screwdriver holes, and added screw holes for the screen. The exterior now looks very different, and I'm much happier with how it looks.
+
+<img width="1470" height="923" alt="Screenshot 2026-12-05 at 12 35 24 PM" src="https://github.com/user-attachments/assets/7a464b40-dc6b-4332-a221-11a5c8726f7c" />
+
+
+**Total time spent: 3h**
 
 
